@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+model/
+mlruns/
+.env
+.dvc/config.local
+venv/
